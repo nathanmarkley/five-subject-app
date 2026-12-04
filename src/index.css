@@ -1170,3 +1170,39 @@ input { font-family: inherit; }
 .unsupported-screen .welcome-hint code {
   overflow-wrap: anywhere;
 }
+
+/* ============================================================
+   SHUTDOWN NOTICE
+   ============================================================ */
+.sunset-wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+/* .app-root is a fixed 100vh; let it fill whatever height the banner leaves */
+.sunset-wrap .app-root {
+  flex: 1;
+  height: auto;
+  min-height: 0;
+}
+.sunset-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px;
+  background: #e8761a;
+  color: #fff;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  flex-shrink: 0;
+}
+.sunset-banner-close {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+.sunset-banner-close:hover { background: rgba(0,0,0,0.15); }
